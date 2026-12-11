@@ -1,5 +1,5 @@
 ---
-title: Singularity-Bench: Can Agents Build Agents?
+title: "Singularity-Bench: Can Agents Build Agents?"
 authors:
   - Yang Zhou
   - Krish Agarwal
@@ -26,8 +26,6 @@ author_notes:
   - "Equal Contribution"
 date: '2026-11-12'
 publishDate: '2026-11-12'
-publication_types:
-  - paper-conference
 publication_types:
   - arxiv
 publication: "Preprint"

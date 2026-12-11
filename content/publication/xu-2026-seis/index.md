@@ -1,5 +1,5 @@
 ---
-title: SEIS: Self-evolving inference systems
+title: "SEIS: Self-evolving inference systems"
 authors:
   - Zhen Xu
   - admin
@@ -8,8 +8,6 @@ authors:
   - Ce Zhang
 date: '2026-10-03'
 publishDate: '2026-10-03'
-publication_types:
-  - paper-conference
 publication_types:
   - arxiv
 publication: "Preprint"
