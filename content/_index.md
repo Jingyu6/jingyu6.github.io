@@ -17,7 +17,11 @@ sections:
     content:
       title: Updates
       text: |2-
-        [2026.09] Our new paper is accepted to NeurIPS 2026, which shows that an embarrassingly simple RAG-based memory module can beat or perform similar to SOTA memory systems on BEAM 100K, EverMemBench, and LongMemEval-S. Stay tuned for the paper!
+        [2026.11] [Singularity Bench](https://infini-ai-lab.github.io/singularity-bench) is out! Check out how frontier agents score compared to strong human baselines on the holistic spectrum of AI development / research tasks. Feel free to try your agents on the benchmark! 
+
+        [2026.10] Introduce [SEIS](https://arxiv.org/abs/2610.04646), where we show how our RSI system beats SoTA serving engines like vLLM, TensorRT-LLM, and SGLang in the single-request workload.
+
+        [2026.09] Our [new paper](https://github.com/Jingyu6/rag-in-a-trenchcoat) is accepted to NeurIPS 2026, which shows that an embarrassingly simple RAG-based memory module can beat or perform similar to SOTA memory systems on BEAM 100K, EverMemBench, and LongMemEval-S. 
 
         [2026.08] Our paper Nemotron-Labs-Diffusion is accepted in EMNLP 2026!
 
